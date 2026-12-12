@@ -1,0 +1,10 @@
+# Claves y credenciales: nunca se publican
+arduino_secrets.h
+secrets.h
+*.key
+
+# Archivos auxiliares
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
